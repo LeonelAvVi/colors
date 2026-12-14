@@ -4,7 +4,7 @@
 
   <!-- Raíz / Inicio -->
   <url>
-    <loc>https://www.spanishlessonsbolivia.com/</loc>
+    <loc>https://spanishcolors.com/</loc>
     <lastmod>2026-03-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -12,7 +12,7 @@
 
   <!-- Home: resumen de todos los servicios (escuela, hostal, agencia, café) -->
   <url>
-    <loc>https://www.spanishlessonsbolivia.com/home.html</loc>
+    <loc>https://spanishcolors.com/home.html</loc>
     <lastmod>2026-03-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
@@ -20,7 +20,7 @@
 
   <!-- School: Escuela de Español (página principal de programas e inmersión) -->
   <url>
-    <loc>https://www.spanishlessonsbolivia.com/index.html</loc>
+    <loc>https://spanishcolors.com/index.html</loc>
     <lastmod>2026-03-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
@@ -28,7 +28,7 @@
 
   <!-- Hostel: alojamiento para estudiantes de la escuela -->
   <url>
-    <loc>https://www.spanishlessonsbolivia.com/hostal.html</loc>
+    <loc>https://spanishcolors.com/hostal.html</loc>
     <lastmod>2026-03-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -36,7 +36,7 @@
 
   <!-- Agency: tours y excursiones para estudiantes -->
   <url>
-    <loc>https://www.spanishlessonsbolivia.com/adventure.html</loc>
+    <loc>https://spanishcolors.com/adventure.html</loc>
     <lastmod>2026-03-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -44,7 +44,7 @@
 
   <!-- Coffee: café bistró para estudiantes -->
   <url>
-    <loc>https://www.spanishlessonsbolivia.com/coffee.html</loc>
+    <loc>https://spanishcolors.com/coffee.html</loc>
     <lastmod>2026-03-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -52,7 +52,7 @@
 
   <!-- Contacto y reservas -->
   <url>
-    <loc>https://www.spanishlessonsbolivia.com/contact.html</loc>
+    <loc>https://spanishcolors.com/contact.html</loc>
     <lastmod>2026-03-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -60,7 +60,7 @@
 
   <!-- Formulario de inscripción / registro -->
   <url>
-    <loc>https://www.spanishlessonsbolivia.com/form.html</loc>
+    <loc>https://spanishcolors.com/form.html</loc>
     <lastmod>2026-03-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
